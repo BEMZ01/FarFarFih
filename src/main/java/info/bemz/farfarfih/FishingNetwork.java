@@ -20,13 +20,13 @@ public final class FishingNetwork {
         registrar.playToClient(OpenFishingMinigamePayload.TYPE, OpenFishingMinigamePayload.STREAM_CODEC, (payload, context) ->
                 context.enqueueWork(() -> {
                     if (FMLEnvironment.dist == Dist.CLIENT) {
-                        FishingMinigameScreen.open(payload.difficultyTier(), payload.previewStack());
+                        FishingMinigameClient.open(payload.difficultyTier(), payload.previewStack());
                     }
                 }));
         registrar.playToClient(CancelPayload.TYPE, CancelPayload.STREAM_CODEC, (payload, context) ->
                 context.enqueueWork(() -> {
                     if (FMLEnvironment.dist == Dist.CLIENT) {
-                        FishingMinigameScreen.closeFromServer();
+                        FishingMinigameClient.close();
                     }
                 }));
         registrar.playToClient(PlayerPosePayload.TYPE, PlayerPosePayload.STREAM_CODEC, (payload, context) ->
