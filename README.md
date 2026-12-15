@@ -50,4 +50,4 @@ This project uses Java 21, Gradle, and NeoForge 21.1.268 for Minecraft 1.21.1. O
 
 ## License
 
-GNU Affero General Public License v3.0 (AGPL-3.0), as declared by the project.
+GNU Lesser General Public License v3.0 (LGPL-3.0), as declared by the project.
